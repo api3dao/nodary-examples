@@ -20,25 +20,25 @@ importers:
         version: 10.0.0(@types/node@26.6.6)(typescript@7.0.2)
       '@nomicfoundation/hardhat-chai-matchers':
         specifier: ^1.0.6
-        version: 1.0.6(@nomiclabs/hardhat-ethers@2.2.3(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)))(chai@4.5.0)(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+        version: 1.0.6(@nomiclabs/hardhat-ethers@2.2.3(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)))(chai@4.5.0)(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
       '@nomicfoundation/hardhat-network-helpers':
         specifier: ^1.1.2
-        version: 1.1.2(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+        version: 1.1.2(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
       '@nomicfoundation/hardhat-toolbox':
         specifier: ^2.0.2
-        version: 2.0.2(908489669c475901cdf286e845f936b2)
+        version: 2.0.2(4acf54d2ca8d13b871726e69c51a0937)
       '@nomiclabs/hardhat-ethers':
         specifier: ^2.2.3
-        version: 2.2.3(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+        version: 2.2.3(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
       '@nomiclabs/hardhat-etherscan':
         specifier: ^3.1.8
-        version: 3.1.8(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+        version: 3.1.8(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
       '@typechain/ethers-v5':
         specifier: ^10.2.1
         version: 10.2.1(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(ethers@5.8.0)(typechain@8.3.2(typescript@7.0.2))(typescript@7.0.2)
       '@typechain/hardhat':
         specifier: ^6.1.6
-        version: 6.1.6(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(@typechain/ethers-v5@10.2.1(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(ethers@5.8.0)(typechain@8.3.2(typescript@7.0.2))(typescript@7.0.2))(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))(typechain@8.3.2(typescript@7.0.2))
+        version: 6.1.6(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(@typechain/ethers-v5@10.2.1(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(ethers@5.8.0)(typechain@8.3.2(typescript@7.0.2))(typescript@7.0.2))(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))(typechain@8.3.2(typescript@7.0.2))
       '@types/chai':
         specifier: ^4.3.20
         version: 4.3.20
@@ -58,14 +58,14 @@ importers:
         specifier: ^5.8.0
         version: 5.8.0
       hardhat:
-        specifier: ^2.29.1
-        version: 2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
+        specifier: ^2.29.2
+        version: 2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
       hardhat-deploy:
         specifier: ^0.14.1
         version: 0.14.1
       hardhat-gas-reporter:
         specifier: ^1.0.10
-        version: 1.0.10(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+        version: 1.0.10(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
       prettier:
         specifier: ^2.8.8
         version: 2.8.8
@@ -77,7 +77,7 @@ importers:
         version: 3.6.2(typescript@7.0.2)
       solidity-coverage:
         specifier: ^0.8.17
-        version: 0.8.17(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+        version: 0.8.17(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
       ts-node:
         specifier: '>=10.9.2'
         version: 10.9.2(@types/node@26.6.6)(typescript@7.0.2)
@@ -821,9 +821,9 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  adm-zip@0.4.16:
-    resolution: {integrity: sha512-TFi4HBKSGfIKsK5YCkKaaFG2m4PEDyViZmEwof3MTIgzimHLto6muaHVpbrljdIvIrFZzEq/p4nafOeLcYegrg==}
-    engines: {node: '>=0.3.0'}
+  adm-zip@0.6.1:
+    resolution: {integrity: sha512-Xwrja8nx9e5o2N1my4DsKCeKpdrnACyr1wtbPxBDgGzKzKyE9kRtBFA8mWldI+RVlD7CBZNWY/wQ2+ydwOR6kQ==}
+    engines: {node: '>=14.0'}
 
   aes-js@3.0.0:
     resolution: {integrity: sha512-H7wUZRn8WpTq9jocdxQ2c8x2sKo9ZVmzfRE13GiNJXfp7NcKYEdvl3vspKjXox6RIG2VtaRe4JFvxG4rqp2Zuw==}
@@ -1639,8 +1639,8 @@ packages:
     peerDependencies:
       hardhat: ^2.0.2
 
-  hardhat@2.29.1:
-    resolution: {integrity: sha512-BVPE15F9+gWH5Eof7aAhprXTi05mNHwn32fwIKMeMFqrkU3Jun1f7NubXsJ0SOeMqu0mchF6KkW7rx1CHinlWw==}
+  hardhat@2.29.2:
+    resolution: {integrity: sha512-PCRtmT0C1B1EmOH0KFMtQZtyhhCi+AoE64u5M//9BYvTrBvJetoy1X7eMS6rZX6vPFNuctp9DM14VgI61rYTYQ==}
     hasBin: true
     peerDependencies:
       ts-node: '*'
@@ -2707,6 +2707,10 @@ packages:
     resolution: {integrity: sha512-raqeBD6NQK4SkWhQzeYKd1KmIG6dllBOTt55Rmkt4HtI9mwdWtJljnrXjAFUBLTSN67HWrOIZ3EPF4kjUw80Bg==}
     engines: {node: '>=14.0'}
 
+  undici@6.29.1:
+    resolution: {integrity: sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==}
+    engines: {node: '>=18.17'}
+
   universalify@0.1.2:
     resolution: {integrity: sha512-rBJeI5CXAlmy1pV+617WB9J63U6XcazHHF2f2dbJix4XzpUF0RS3Zbj0FGIOCAva5P/d/GBOYaACQ1w+0azUkg==}
     engines: {node: '>= 4.0.0'}
@@ -2727,11 +2731,6 @@ packages:
 
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
-
-  uuid@8.3.2:
-    resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
-    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
-    hasBin: true
 
   v8-compile-cache-lib@3.0.1:
     resolution: {integrity: sha512-wa7YjyUGfNZngI/vtK0UHAN+lgDCxBPCylVXGp0zu59Fz5aiGtNXaq3DhIov063MorB+VfufLh3JlF2KdTK3xg==}
@@ -3490,41 +3489,41 @@ snapshots:
       '@nomicfoundation/edr-linux-x64-musl': 0.12.0-next.23
       '@nomicfoundation/edr-win32-x64-msvc': 0.12.0-next.23
 
-  '@nomicfoundation/hardhat-chai-matchers@1.0.6(@nomiclabs/hardhat-ethers@2.2.3(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)))(chai@4.5.0)(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))':
+  '@nomicfoundation/hardhat-chai-matchers@1.0.6(@nomiclabs/hardhat-ethers@2.2.3(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)))(chai@4.5.0)(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))':
     dependencies:
       '@ethersproject/abi': 5.8.0
-      '@nomiclabs/hardhat-ethers': 2.2.3(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+      '@nomiclabs/hardhat-ethers': 2.2.3(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
       '@types/chai-as-promised': 7.1.8
       chai: 4.5.0
       chai-as-promised: 7.1.2(chai@4.5.0)
       deep-eql: 4.1.4
       ethers: 5.8.0
-      hardhat: 2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
+      hardhat: 2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
       ordinal: 1.0.3
 
-  '@nomicfoundation/hardhat-network-helpers@1.1.2(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))':
+  '@nomicfoundation/hardhat-network-helpers@1.1.2(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))':
     dependencies:
       ethereumjs-util: 7.1.5
-      hardhat: 2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
+      hardhat: 2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
 
-  '@nomicfoundation/hardhat-toolbox@2.0.2(908489669c475901cdf286e845f936b2)':
+  '@nomicfoundation/hardhat-toolbox@2.0.2(4acf54d2ca8d13b871726e69c51a0937)':
     dependencies:
       '@ethersproject/abi': 5.8.0
       '@ethersproject/providers': 5.8.0
-      '@nomicfoundation/hardhat-chai-matchers': 1.0.6(@nomiclabs/hardhat-ethers@2.2.3(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)))(chai@4.5.0)(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
-      '@nomicfoundation/hardhat-network-helpers': 1.1.2(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
-      '@nomiclabs/hardhat-ethers': 2.2.3(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
-      '@nomiclabs/hardhat-etherscan': 3.1.8(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+      '@nomicfoundation/hardhat-chai-matchers': 1.0.6(@nomiclabs/hardhat-ethers@2.2.3(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)))(chai@4.5.0)(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+      '@nomicfoundation/hardhat-network-helpers': 1.1.2(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+      '@nomiclabs/hardhat-ethers': 2.2.3(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+      '@nomiclabs/hardhat-etherscan': 3.1.8(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
       '@typechain/ethers-v5': 10.2.1(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(ethers@5.8.0)(typechain@8.3.2(typescript@7.0.2))(typescript@7.0.2)
-      '@typechain/hardhat': 6.1.6(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(@typechain/ethers-v5@10.2.1(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(ethers@5.8.0)(typechain@8.3.2(typescript@7.0.2))(typescript@7.0.2))(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))(typechain@8.3.2(typescript@7.0.2))
+      '@typechain/hardhat': 6.1.6(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(@typechain/ethers-v5@10.2.1(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(ethers@5.8.0)(typechain@8.3.2(typescript@7.0.2))(typescript@7.0.2))(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))(typechain@8.3.2(typescript@7.0.2))
       '@types/chai': 4.3.20
       '@types/mocha': 10.0.10
       '@types/node': 26.6.6
       chai: 4.5.0
       ethers: 5.8.0
-      hardhat: 2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
-      hardhat-gas-reporter: 1.0.10(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
-      solidity-coverage: 0.8.17(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+      hardhat: 2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
+      hardhat-gas-reporter: 1.0.10(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
+      solidity-coverage: 0.8.17(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))
       ts-node: 10.9.2(@types/node@26.6.6)(typescript@7.0.2)
       typechain: 8.3.2(typescript@7.0.2)
       typescript: 7.0.2
@@ -3560,12 +3559,12 @@ snapshots:
       '@nomicfoundation/solidity-analyzer-linux-x64-musl': 0.1.2
       '@nomicfoundation/solidity-analyzer-win32-x64-msvc': 0.1.2
 
-  '@nomiclabs/hardhat-ethers@2.2.3(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))':
+  '@nomiclabs/hardhat-ethers@2.2.3(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))':
     dependencies:
       ethers: 5.8.0
-      hardhat: 2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
+      hardhat: 2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
 
-  '@nomiclabs/hardhat-etherscan@3.1.8(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))':
+  '@nomiclabs/hardhat-etherscan@3.1.8(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))':
     dependencies:
       '@ethersproject/abi': 5.8.0
       '@ethersproject/address': 5.8.0
@@ -3573,7 +3572,7 @@ snapshots:
       chalk: 2.4.2
       debug: 4.4.3(supports-color@8.1.1)
       fs-extra: 7.0.1
-      hardhat: 2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
+      hardhat: 2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
       lodash: 4.18.1
       semver: 6.3.2
       table: 6.9.0
@@ -3700,14 +3699,14 @@ snapshots:
       typechain: 8.3.2(typescript@7.0.2)
       typescript: 7.0.2
 
-  '@typechain/hardhat@6.1.6(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(@typechain/ethers-v5@10.2.1(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(ethers@5.8.0)(typechain@8.3.2(typescript@7.0.2))(typescript@7.0.2))(ethers@5.8.0)(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))(typechain@8.3.2(typescript@7.0.2))':
+  '@typechain/hardhat@6.1.6(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(@typechain/ethers-v5@10.2.1(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(ethers@5.8.0)(typechain@8.3.2(typescript@7.0.2))(typescript@7.0.2))(ethers@5.8.0)(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2))(typechain@8.3.2(typescript@7.0.2))':
     dependencies:
       '@ethersproject/abi': 5.8.0
       '@ethersproject/providers': 5.8.0
       '@typechain/ethers-v5': 10.2.1(@ethersproject/abi@5.8.0)(@ethersproject/providers@5.8.0)(ethers@5.8.0)(typechain@8.3.2(typescript@7.0.2))(typescript@7.0.2)
       ethers: 5.8.0
       fs-extra: 9.1.0
-      hardhat: 2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
+      hardhat: 2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
       typechain: 8.3.2(typescript@7.0.2)
 
   '@types/bn.js@5.2.0':
@@ -3844,7 +3843,7 @@ snapshots:
 
   acorn@8.19.0: {}
 
-  adm-zip@0.4.16: {}
+  adm-zip@0.6.1: {}
 
   aes-js@3.0.0: {}
 
@@ -4844,11 +4843,11 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  hardhat-gas-reporter@1.0.10(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)):
+  hardhat-gas-reporter@1.0.10(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)):
     dependencies:
       array-uniq: 1.0.3
       eth-gas-reporter: 0.2.27
-      hardhat: 2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
+      hardhat: 2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
       sha1: 1.1.1
     transitivePeerDependencies:
       - '@codechecks/client'
@@ -4857,14 +4856,14 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2):
+  hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2):
     dependencies:
       '@ethereumjs/util': 9.1.0
       '@ethersproject/abi': 5.8.0
       '@nomicfoundation/edr': 0.12.0-next.23
       '@nomicfoundation/solidity-analyzer': 0.1.2
       '@sentry/node': 5.30.0
-      adm-zip: 0.4.16
+      adm-zip: 0.6.1
       aggregate-error: 3.1.0
       ansi-escapes: 4.3.2
       boxen: 5.1.2
@@ -4895,8 +4894,7 @@ snapshots:
       stacktrace-parser: 0.1.11
       tinyglobby: 0.2.17
       tsort: 0.0.1
-      undici: 5.29.0
-      uuid: 8.3.2
+      undici: 6.29.1
       ws: 7.5.13
     optionalDependencies:
       ts-node: 10.9.2(@types/node@26.6.6)(typescript@7.0.2)
@@ -5740,7 +5738,7 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  solidity-coverage@0.8.17(hardhat@2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)):
+  solidity-coverage@0.8.17(hardhat@2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)):
     dependencies:
       '@ethersproject/abi': 5.8.0
       '@solidity-parser/parser': 0.20.2
@@ -5751,7 +5749,7 @@ snapshots:
       ghost-testrpc: 0.0.2
       global-modules: 2.0.0
       globby: 10.0.2
-      hardhat: 2.29.1(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
+      hardhat: 2.29.2(ts-node@10.9.2(@types/node@26.6.6)(typescript@7.0.2))(typescript@7.0.2)
       jsonschema: 1.5.0
       lodash: 4.18.1
       mocha: 10.8.2
@@ -6030,6 +6028,8 @@ snapshots:
     dependencies:
       '@fastify/busboy': 2.1.1
 
+  undici@6.29.1: {}
+
   universalify@0.1.2: {}
 
   universalify@2.0.1: {}
@@ -6043,8 +6043,6 @@ snapshots:
   utf8@3.0.0: {}
 
   util-deprecate@1.0.2: {}
-
-  uuid@8.3.2: {}
 
   v8-compile-cache-lib@3.0.1: {}
 
